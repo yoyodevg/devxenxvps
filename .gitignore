@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+upload_bots/
+inf/
+.env.*
+!.env.example
